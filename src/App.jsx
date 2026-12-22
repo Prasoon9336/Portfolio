@@ -8,7 +8,7 @@ import ProjectsPage from "./pages/ProjectsPage";
 import WeatherPage from "./pages/WeatherPage";
 import Dictionary from "./pages/Dictionary";
 import ContactPage from "./pages/ContactPage";
-~
+
 const pageComponents = {
   home: HomePage,
   about: AboutPage,
